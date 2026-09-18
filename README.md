@@ -528,6 +528,7 @@ A   = Alpha 透明通道
 # 推荐组合
 
 ## 1. 高画质
+-c:v libvpx-vp9 -pix_fmt yuva420p -crf 20 -b:v 0 -cpu-used 2 -auto-alt-ref 0
 
 ```text
 -c:v libvpx-vp9
@@ -549,6 +550,7 @@ A   = Alpha 透明通道
 ---
 
 ## 2. 推荐 / 均衡
+-c:v libvpx-vp9 -pix_fmt yuva420p -crf 24 -b:v 0 -cpu-used 3 -auto-alt-ref 0
 
 ```text
 -c:v libvpx-vp9
@@ -569,6 +571,7 @@ A   = Alpha 透明通道
 ---
 
 ## 3. 小体积
+-c:v libvpx-vp9 -pix_fmt yuva420p -crf 28 -b:v 0 -cpu-used 3 -auto-alt-ref 0
 
 ```text
 -c:v libvpx-vp9
@@ -590,6 +593,7 @@ A   = Alpha 透明通道
 ---
 
 ## 4. 极小体积
+-c:v libvpx-vp9 -pix_fmt yuva420p -crf 32 -b:v 0 -cpu-used 4 -auto-alt-ref 0
 
 ```text
 -c:v libvpx-vp9
